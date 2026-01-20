@@ -1,0 +1,5 @@
+encryptionsalt: v1:ZaehWz72qug=:v1:MUA/flFl/DHgB/xz:FbMhdRcD9J4lOVYYQ7CAor9wk12nNg==
+config:
+  aws:region: us-east-1
+  aws:skipCredentialsValidation: "true"
+  aws:skipRegionValidation: "true"
